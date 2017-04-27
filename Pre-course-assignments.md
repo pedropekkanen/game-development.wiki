@@ -46,6 +46,9 @@ Adding a Rigidbody component to an object will put its motion under the control 
 
 The time in seconds it took to complete the last frame.
 
+## Assignment PCA3
+[Roll-a-Ball](http://student.labranet.jamk.fi/~H4193/roll-a-ball/)
+
 ## Assignment PCA4
 1. Castle Crashers like rpg. The difference is that characters are pirates.
 2. Co-op game where players are helping each other to get through puzzles. One character is a humanoid and the other is something that can change its form into e.g. cloud/wind/light source
