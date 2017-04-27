@@ -1,3 +1,9 @@
+## Assignment PCA1
+I have been in couple of game projects before. My first prjects was copy of classic bomberman game 
+made with java. Game was made as an assignment for object oriented programming course. The second game was
+also a school project but this time made with Unity. I didn't use Unity much myself but I did assets from voxels
+and animations using Blender. In this project I want to be programmer and animator.
+
 ## Assignment PCA2
 **_1. What is GameObject? Where is it used?_**
 
