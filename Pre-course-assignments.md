@@ -56,4 +56,4 @@ The time in seconds it took to complete the last frame.
 4. Two player qwop
 5. Shooter where everything starts going faster when player is hurt
 
-![castle crashers like game](http://student.labranet.jamk.fi/~H4193/delete/pirategame.png)
+![castle crashers like game](https://github.com/pedropekkanen/game-development/blob/master/images/pirategame.png)
