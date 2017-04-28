@@ -57,3 +57,4 @@ The time in seconds it took to complete the last frame.
 5. Shooter where everything starts going faster when player is hurt
 
 ![castle-crashers-like-game](http://student.labranet.jamk.fi/~H4193/delete/pirategame.jpg)
+![](http://student.labranet.jamk.fi/~H4193/delete/pirategame.jpg)
