@@ -1,25 +1,31 @@
 ## A. Choose a game and analyze it
 
-_**What is the game **_
+_**What is the game**_
 
 _**a) you like the most**_
+
 Super smash bros melee
 
 _**why?**_
+
 It's competetive and fun at the same time
 
 _**b) is the most impressive**_
+
 GTA V
 
 _**why?**_
+
 The game is massive. The open world is huge and there is a lot of things to do in it. It also has 
 an online multiplayer thas has content creator toolset lets players create their own parameters for custom job
 
 
 _**c) you keep on playing time after time (perhaps several years)?**_
+
 pokemon go
 
 _**why?**_
+
 I've been playing Pokemon Go since its launch almost every day. I like pokemon and I keep my phone 
 with me everywhere I go so why not walk eggs and catch pokemon or fight over gyms while moving from 
 place to place. There's definetily times when it feels very repeatetive and I only play to keep my 
@@ -42,6 +48,7 @@ The game is free to play but it supports in-app purchases where players can purc
 in-game items.
 
 _**2. Does it have any target behaviors?**_
+
 One target behavior is to walk as much as possible.
 
 
