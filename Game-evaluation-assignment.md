@@ -34,6 +34,8 @@ the game fresh.
 
 ## B) Pick a game from the previous task and continue on that for deeper analysis:
 
+I picked Pokemon Go
+
 _**What game mechanics it has?**_
 
 Moving, cathing pokemon, powering up pokemon, collecting items, attacking a gym, defensing a gym, 
